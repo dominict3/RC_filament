@@ -13,4 +13,4 @@ https://cad.onshape.com/documents/7ec4daa396b7df226e265e23/w/d62ec7d41c6cd38fede
 <img width="1127" height="900" alt="Screenshot 2026-09-16 202928" src="https://github.com/user-attachments/assets/93cd29b4-bad1-4cf1-94a2-66a46aec1376" />
 
 # wiring schematic
-<img width="1143" height="818" alt="image" src="https://github.com/user-attachments/assets/3224ec91-0424-49b3-9945-49bcfd0fd7c0" />
+<img width="1360" height="1083" alt="image" src="https://github.com/user-attachments/assets/b58f1d3d-74d9-400e-b7e1-31d301418446" />
